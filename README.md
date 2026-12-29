@@ -17,19 +17,6 @@ This repository is an original implementation. Architectural inspiration came fr
 
 This system is a local, security-conscious application. It is not declared production-ready or compliant with a regulatory framework.
 
----
-
-## Demo
-
-
-
-https://github.com/user-attachments/assets/7703472c-3bb0-43e6-a591-912a6b1ef5e5
-
-
-
-(https://github.com/csstudentkaum/multi-agent-data-analysis-pipeline/blob/main/agentic-analytics-engine-human-voice-demo.mp4)
-
-This walkthrough shows sign-in, sample CSV and Excel upload, a completed analysis run with external AI left off, quality and relationship results, KPIs and charts, local verified insights, downloads, viewer access, and administration.
 
 ---
 
@@ -280,6 +267,17 @@ See [docs/security-assessment.md](docs/security-assessment.md) for tested contro
 - Execute approved joins after analyst review
 - Add chart filters beyond the current numeric-column name filter
 - Add an automated dependency vulnerability scan in CI
+
+---
+
+## Demo
+
+
+
+https://github.com/user-attachments/assets/7703472c-3bb0-43e6-a591-912a6b1ef5e5
+
+This walkthrough shows sign-in, sample CSV and Excel upload, a completed analysis run with external AI left off, quality and relationship results, KPIs and charts, local verified insights, downloads, viewer access, and administration.
+
 
 ---
 
