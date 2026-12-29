@@ -23,7 +23,7 @@ This system is a local, security-conscious application. It is not declared produ
 
 <video src="agentic-analytics-engine-human-voice-demo.mp4" controls width="100%"></video>
 
-[Watch the demo video](https://github.com/csstudentkaum/multi-agent-data-analysis-pipeline/blob/main/agentic-analytics-engine-human-voice-demo.mp4)
+(https://github.com/csstudentkaum/multi-agent-data-analysis-pipeline/blob/main/agentic-analytics-engine-human-voice-demo.mp4)
 
 This walkthrough shows sign-in, sample CSV and Excel upload, a completed analysis run with external AI left off, quality and relationship results, KPIs and charts, local verified insights, downloads, viewer access, and administration.
 
