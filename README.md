@@ -21,20 +21,11 @@ This system is a local, security-conscious application. It is not declared produ
 
 ## Demo
 
-> **Placeholder.** No public demo URL is published for this repository. Replace this note with the hosted demo or video URL when one is available.
+<video src="agentic-analytics-engine-human-voice-demo.mp4" controls width="100%"></video>
 
-Local UI captures already in the repository are shown in [Application Screenshots](#application-screenshots).
+[Watch the demo video](https://github.com/csstudentkaum/multi-agent-data-analysis-pipeline/blob/main/agentic-analytics-engine-human-voice-demo.mp4)
 
-A local walkthrough of the application covers:
-
-- Sign-in and role-aware navigation
-- Upload of sample CSV and Excel files with a table preview
-- A completed analysis run with external AI left off
-- Quality, schema comparison, relationship suggestions, KPIs, and Plotly charts
-- Local insights checked against calculated metrics
-- Downloads, viewer access to a shared report, and administration
-
-To run the same path locally, follow [Getting Started](#getting-started), sign in, upload files from `sample_data/`, and start the workflow.
+This walkthrough shows sign-in, sample CSV and Excel upload, a completed analysis run with external AI left off, quality and relationship results, KPIs and charts, local verified insights, downloads, viewer access, and administration.
 
 ---
 
