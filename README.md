@@ -21,7 +21,7 @@ This system is a local, security-conscious application. It is not declared produ
 
 ## Demo
 
-<video src="agentic-analytics-engine-human-voice-demo.mp4" controls width="100%"></video>
+![Project Demo](./path/to/demo.gif)
 
 (https://github.com/csstudentkaum/multi-agent-data-analysis-pipeline/blob/main/agentic-analytics-engine-human-voice-demo.mp4)
 
