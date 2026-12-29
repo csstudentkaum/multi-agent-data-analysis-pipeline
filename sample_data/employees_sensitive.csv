@@ -1,0 +1,4 @@
+employee_id,email,phone,national_id,salary,department
+E01,amina.cole@examplecorp.test,+966500000001,1000000001,12000,Finance
+E02,jonas.pell@examplecorp.test,+966500000002,1000000002,9800,Operations
+E03,priya.shah@examplecorp.test,+966500000003,1000000003,11000,Sales

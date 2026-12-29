@@ -1,0 +1,4 @@
+order_id,customer_id,sku,order_date,qty,net_revenue,channel,currency
+1001,C01,P10,2025-01-05,2,40.0,store,SAR
+1002,C02,P11,2025-01-12,1,18.5,online,SAR
+1003,C01,P12,2025-02-02,4,72.0,store,SAR

@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+var/
+*.sqlite
+*.sqlite-journal
+.streamlit/secrets.toml
+.DS_Store
+*.log
+htmlcov/
+.coverage
